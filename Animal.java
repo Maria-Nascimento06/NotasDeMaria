@@ -13,8 +13,8 @@ public class Animal {
     public Animal(String nome) {
         this.nome = nome;
 
-        Cachorro meuCachorro = new Cachorro("Thor", "pitbull");
 
     }
     }
+
 
